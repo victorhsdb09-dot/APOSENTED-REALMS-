@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142319">
+<title>APOSENTED REALMS</title>
+<style>
+:root{--bg:#101a13;--panel:#19281d;--panel2:#233a29;--green:#315f39;--lime:#8fca75;--muted:#b9cbb7;--line:#35513a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f8f3;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#142319ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1050px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:950;letter-spacing:1.5px;line-height:1.02;font-size:19px}.brand span{display:block;color:var(--lime);font-size:23px}
+.plus{border:0;border-radius:12px;background:#285b35;color:white;width:46px;height:46px;font-size:28px;cursor:pointer}
+main{max-width:1050px;margin:auto;padding:20px 16px 50px}.hero{min-height:300px;border-radius:22px;overflow:hidden;display:grid;place-items:center;text-align:center;padding:30px 18px;background:linear-gradient(180deg,#08130a55,#08130acc),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=85') center/cover;border:1px solid var(--line)}
+.hero h1{font-size:clamp(32px,7vw,62px);margin:0;letter-spacing:2px;text-shadow:0 3px 18px #000}.hero p{color:#e0eddb;margin:10px 0 0;font-weight:600}
+.section{margin-top:30px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}.section h2{margin:0;font-size:22px}.sub{color:var(--muted);font-size:13px;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;overflow:hidden}.landscape{height:145px;background-size:cover;background-position:center;position:relative}.landscape:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101a13a8,transparent 65%)}
+.card-body{padding:15px}.card h3{margin:0 0 7px;font-size:18px}.meta{color:var(--muted);font-size:13px;margin:4px 0 12px}.pill{display:inline-block;background:#294b31;color:#d8f2d0;border:1px solid #416b47;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:750}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;border:0;border-radius:10px;padding:11px 14px;background:var(--green);color:#fff;font-weight:800;cursor:pointer}.btn:hover,.plus:hover{filter:brightness(1.15)}.btn.secondary{background:#29372c;border:1px solid var(--line)}.btn.full{width:100%}
+.featured{border-color:#739e62;box-shadow:0 0 0 1px #739e6233}.featured .landscape{height:185px}
+form,.loginbox{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:17px}
+label{display:block;font-size:13px;color:#d9e6d6;margin:12px 0 6px}input,select{width:100%;background:#0f1a12;border:1px solid #456348;color:white;border-radius:10px;padding:12px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--lime)}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.formgrid .wide{grid-column:1/-1}.notice{font-size:12px;color:var(--muted);line-height:1.5}.empty{padding:18px;border:1px dashed #49644b;border-radius:12px;color:var(--muted);font-size:13px}
+footer{text-align:center;color:#91a68e;font-size:12px;padding:28px 10px}
+.modal{display:none;position:fixed;inset:0;z-index:10;background:#0009;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.modalbox{width:min(520px,100%);background:#19281d;border:1px solid #527454;border-radius:18px;padding:20px;max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center}.close{background:none;border:0;color:white;font-size:25px;cursor:pointer}
+@media(max-width:600px){main{padding:14px 12px 36px}.hero{min-height:240px}.formgrid{grid-template-columns:1fr}.formgrid .wide{grid-column:auto}.section h2{font-size:20px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">APOSENTED <span>REALMS</span></div><button class="plus" id="openModal" aria-label="Adicionar Realm">+</button></div></header>
+<main>
+<section class="hero"><div><h1>APOSENTED REALMS</h1><p>A comunidade de Realms PvP</p><span class="pill">BEDROCK • JAVA</span></div></section>
+<section class="section"><div class="section-head"><div><h2>Realms públicos</h2><div class="sub">Encontre um Realm para jogar.</div></div></div><div class="grid">
+<article class="card"><div class="landscape" style="background-image:url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Xalker PvP</h3><span class="pill">PvP</span><p class="meta">Convite ainda não informado.</p></div></article>
+<article class="card"><div class="landscape" style="background-image:url('https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Realm Anarchy</h3><span class="pill">Anarquia • PvP</span><p class="meta">Convite ainda não informado.</p></div></article>
+</div></section>
+<section class="section"><div class="section-head"><div><h2>Realm em destaque</h2><div class="sub">O Realm principal da comunidade.</div></div></div><div class="grid">
+<article class="card featured"><div class="landscape" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><span class="pill">PRINCIPAL</span><h3 style="margin-top:9px">REALMS PVLX</h3><p class="meta">Capacidade: 10 jogadores</p><a class="btn full" target="_blank" rel="noopener" href="https://realms.gg/vggA9SmxtpheuYY">Abrir convite ↗</a></div></article>
+</div></section>
+<section class="section" id="communityRealms"><div class="section-head"><div><h2>Realms da comunidade</h2><div class="sub">Cadastros feitos neste navegador.</div></div></div><div id="realmList" class="grid"></div></section>
+<section class="section"><h2>Entrar na comunidade</h2><div class="loginbox" style="margin-top:14px"><p style="margin-top:0">Entre para acompanhar a comunidade e, futuramente, gerenciar seus cadastros.</p><button class="btn secondary full" id="googleBtn">G&nbsp; Continuar com Google</button><p class="notice" id="googleNote">O login Google ainda precisa ser conectado por uma autenticação oficial.</p></div></section>
+<footer>APOSENTED REALMS · Comunidade Minecraft PvP<br>Protótipo V1</footer>
+</main>
+<div class="modal" id="modal"><div class="modalbox"><div class="modalhead"><h2 style="margin:0">Adicionar meu Realm</h2><button class="close" id="closeModal" aria-label="Fechar">×</button></div><p class="notice">Entre com uma conta antes de cadastrar seu Realm.</p>
+<form id="realmForm"><label for="realmName">Nome do Realm</label><input id="realmName" maxlength="45" required placeholder="Ex.: Meu Realm PvP"><div class="formgrid"><div class="wide"><label for="capacity">Quantas pessoas cabem nele?</label><select id="capacity" required><option value="5">5 jogadores</option><option value="10" selected>10 jogadores</option></select></div><div class="wide"><label for="invite">Link de convite do Realm</label><input id="invite" type="url" required placeholder="https://realms.gg/..."></div></div><p class="notice">Nesta versão, os cadastros ficam salvos somente neste navegador. Para aparecerem para todos, ainda será necessário conectar um banco de dados.</p><button class="btn full" type="submit">Publicar Realm</button></form>
+</div></div>
+<script>
+const STORAGE_KEY='aposented_realms_v1';
+const initial=[{name:'REALMS GAAT',capacity:10,invite:'https://realms.gg/vggA9SmxtpheuYY'}];
+const readRealms=()=>{try{return JSON.parse(localStorage.getItem(STORAGE_KEY))||initial}catch{return initial}};
+let realms=readRealms();const list=document.getElementById('realmList');
+function safeUrl(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}}
+function render(){list.innerHTML='';if(!realms.length){list.innerHTML='<div class="empty">Ainda não há Realms cadastrados pela comunidade.</div>';return}realms.forEach(r=>{const card=document.createElement('article');card.className='card';const landscape=document.createElement('div');landscape.className='landscape';landscape.style.backgroundImage="url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80')";const body=document.createElement('div');body.className='card-body';const title=document.createElement('h3');title.textContent=r.name;const pill=document.createElement('span');pill.className='pill';pill.textContent='COMUNIDADE';const meta=document.createElement('p');meta.className='meta';meta.textContent='Capacidade: '+r.capacity+' jogadores';body.append(title,pill,meta);const url=safeUrl(r.invite);if(url){const a=document.createElement('a');a.className='btn full';a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Abrir convite ↗';body.append(a)}card.append(landscape,body);list.append(card)})}
+render();const modal=document.getElementById('modal');document.getElementById('openModal').onclick=()=>modal.classList.add('show');document.getElementById('closeModal').onclick=()=>modal.classList.remove('show');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+document.getElementById('googleBtn').onclick=()=>{document.getElementById('googleNote').textContent='O login Google ainda não está configurado. Não digite sua senha aqui.'};
+document.getElementById('realmForm').addEventListener('submit',e=>{e.preventDefault();alert('Crie uma conta primeiro. O login Google ainda não está ativo nesta versão.');});
+</script>
+</body></html>
